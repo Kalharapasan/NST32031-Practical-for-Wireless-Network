@@ -1,0 +1,11 @@
+# Model    Battery_Capacity(mAh) Screen_Size(inches) Price(USD)
+SAMSUNG    4000                  6.1                  700
+Xiaomi     3200                  5.5                  600
+Nokia      4500                  6.4                  800
+VIVO       3700                  6.0                  750
+oppo       3000                  5.8                  550
+POCO       4200                  6.2                  850
+SONY       3500                  5.7                  680
+HUAWEI     3800                  6.3                  720
+Apple      4100                  6.5                  900
+realme     3400                  6.0                  670

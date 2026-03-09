@@ -1,0 +1,29 @@
+cd ns-allinone-3.42/./build.py --enable-examples --enable-tests
+
+sudo apt install default-jre
+
+wget https://www.nsnam.org/releases/ns-allinone-3.43.tar.bz2
+
+tar -xjf ns-allinone-3.43.tar.bz2
+
+cd  ns-allinone-3.43
+
+./build.py
+
+
+ns-3.43/scratch/first.cc
+
+
+cd ns-3.43
+
+./ns3 run scratch/first.cc
+
+cd tracemetrics-1.4.0
+
+java -jar tracemetrics.jar
+
+unzip tracemetrics-1.4.0.zip
+
+cd tracemetrics-1.4.0
+
+java -jar tracemetrics.jar
